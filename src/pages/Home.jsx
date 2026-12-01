@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import heroImage from "../assets/heroimage.png";
+import heroImage from "../assets/New Hero Image.png";
 import { useLanguage, TextSegments } from "../i18n/LanguageContext";
 import {
   ArrowRight,
