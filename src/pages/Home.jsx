@@ -148,11 +148,11 @@ const Home = () => {
 
 {/* RIGHT */}
 
-<div ref={heroRightRef} className="relative mx-auto flex w-full max-w-[420px] justify-center lg:max-w-none">
+<div ref={heroRightRef} className="relative mx-auto w-full max-w-[420px] lg:ml-auto lg:mr-0 lg:max-w-[520px]">
 
   {/* Glow */}
 
-  <div className="absolute inset-0 rounded-[40px] bg-gradient-to-r from-violet-300/20 via-yellow-200/20 to-green-300/20 blur-3xl"></div>
+  <div className="pointer-events-none absolute -inset-4 rounded-[40px] bg-gradient-to-r from-violet-300/20 via-yellow-200/20 to-green-300/20 blur-3xl"></div>
 
   {/* Image Card */}
 
@@ -161,7 +161,7 @@ const Home = () => {
     <img
       src={heroImage}
       alt="Montessori"
-      className="h-auto w-full object-cover lg:w-[470px]"
+      className="block h-auto w-full object-cover"
     />
 
   </div>
