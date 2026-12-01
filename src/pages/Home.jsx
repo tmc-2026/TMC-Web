@@ -156,12 +156,12 @@ const Home = () => {
 
   {/* Image Card */}
 
-  <div className="relative w-full overflow-hidden rounded-[28px] bg-white p-2 shadow-2xl sm:rounded-[40px] sm:p-3">
+  <div className="relative w-full overflow-hidden rounded-[28px] shadow-2xl sm:rounded-[40px]">
 
     <img
       src={heroImage}
       alt="Montessori"
-      className="h-auto w-full rounded-[22px] object-cover sm:rounded-[30px] lg:w-[470px]"
+      className="h-auto w-full object-cover lg:w-[470px]"
     />
 
   </div>
